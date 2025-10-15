@@ -1,0 +1,11 @@
+# Ignorar arquivos compilados e de build
+dist/
+
+# Ignorar dependências
+node_modules/
+
+# Ignorar arquivos de ambiente
+.env
+
+# Ignorar logs
+*.log

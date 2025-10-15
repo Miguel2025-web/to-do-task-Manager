@@ -1,0 +1,15 @@
+{
+  "name": "todo-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gerenciador de tarefas fullstack (NestJS + Prisma + PostgreSQL | React + Vite + Tailwind)",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run start:dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
